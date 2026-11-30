@@ -1,6 +1,109 @@
 {
   "sorteos": [
     {
+      "numero": 3430,
+      "fecha": "2026-11-29",
+      "fuente_url": "https://numerosganadores.com.ar/ultimosorteo",
+      "tradicional": [
+        22,
+        30,
+        33,
+        36,
+        37,
+        44
+      ],
+      "segunda": [
+        8,
+        14,
+        21,
+        22,
+        27,
+        31
+      ],
+      "revancha": [
+        0,
+        7,
+        8,
+        17,
+        38,
+        41
+      ],
+      "siempre_sale": [
+        3,
+        6,
+        8,
+        38,
+        39,
+        43
+      ],
+      "premios": {
+        "tradicional": [
+          {
+            "aciertos": 6,
+            "vacante": true,
+            "ganadores": null,
+            "monto": 1808489088
+          },
+          {
+            "aciertos": 5,
+            "vacante": false,
+            "ganadores": 8,
+            "monto": 6737612
+          },
+          {
+            "aciertos": 4,
+            "vacante": false,
+            "ganadores": 706,
+            "monto": 22904
+          }
+        ],
+        "segunda": [
+          {
+            "aciertos": 6,
+            "vacante": true,
+            "ganadores": null,
+            "monto": 1100000000
+          },
+          {
+            "aciertos": 5,
+            "vacante": false,
+            "ganadores": 122,
+            "monto": 441810
+          },
+          {
+            "aciertos": 4,
+            "vacante": false,
+            "ganadores": 3399,
+            "monto": 4757
+          }
+        ],
+        "revancha": [
+          {
+            "aciertos": 6,
+            "vacante": true,
+            "ganadores": null,
+            "monto": 4721980018
+          }
+        ],
+        "siempre_sale": [
+          {
+            "aciertos": 5,
+            "vacante": false,
+            "ganadores": 8,
+            "monto": 60444225
+          }
+        ],
+        "pozo_extra": [
+          {
+            "aciertos": 6,
+            "vacante": false,
+            "ganadores": 1407,
+            "monto": 142146
+          }
+        ]
+      }
+    },
+    {
       "numero": 3429,
       "fecha": "2026-11-25",
       "fuente_url": "https://numerosganadores.com.ar/ultimosorteo",
@@ -4225,10 +4328,10 @@
     }
   ],
   "proximo_sorteo": {
-    "numero": 3430,
-    "fecha": "2026-11-29",
-    "pozo_estimado": 8600000000
+    "numero": 3431,
+    "fecha": "2026-12-02",
+    "pozo_estimado": 9000000000
   },
-  "last_updated": "2026-11-29T20:27:09.846001+00:00",
-  "ultimo_notificado": 3429
+  "last_updated": "2026-11-30T00:40:17.480230+00:00",
+  "ultimo_notificado": 3430
 }
