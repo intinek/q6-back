@@ -1,6 +1,109 @@
 {
   "sorteos": [
     {
+      "numero": 3432,
+      "fecha": "2026-12-06",
+      "fuente_url": "https://numerosganadores.com.ar/ultimosorteo",
+      "tradicional": [
+        5,
+        18,
+        26,
+        31,
+        43,
+        44
+      ],
+      "segunda": [
+        3,
+        6,
+        21,
+        40,
+        41,
+        45
+      ],
+      "revancha": [
+        0,
+        4,
+        9,
+        12,
+        20,
+        28
+      ],
+      "siempre_sale": [
+        12,
+        14,
+        18,
+        22,
+        28,
+        34
+      ],
+      "premios": {
+        "tradicional": [
+          {
+            "aciertos": 6,
+            "vacante": true,
+            "ganadores": null,
+            "monto": 2433236551
+          },
+          {
+            "aciertos": 5,
+            "vacante": false,
+            "ganadores": 15,
+            "monto": 3801993.6
+          },
+          {
+            "aciertos": 4,
+            "vacante": false,
+            "ganadores": 1083,
+            "monto": 15797.76
+          }
+        ],
+        "segunda": [
+          {
+            "aciertos": 6,
+            "vacante": true,
+            "ganadores": null,
+            "monto": 1100000000
+          },
+          {
+            "aciertos": 5,
+            "vacante": false,
+            "ganadores": 22,
+            "monto": 2592268.36
+          },
+          {
+            "aciertos": 4,
+            "vacante": false,
+            "ganadores": 1093,
+            "monto": 15653.22
+          }
+        ],
+        "revancha": [
+          {
+            "aciertos": 6,
+            "vacante": false,
+            "ganadores": 1,
+            "monto": 5791808923
+          }
+        ],
+        "siempre_sale": [
+          {
+            "aciertos": 6,
+            "vacante": false,
+            "ganadores": 1,
+            "monto": 511603552
+          }
+        ],
+        "pozo_extra": [
+          {
+            "aciertos": 6,
+            "vacante": false,
+            "ganadores": 1905,
+            "monto": 104986.88
+          }
+        ]
+      }
+    },
+    {
       "numero": 3431,
       "fecha": "2026-12-02",
       "fuente_url": "https://numerosganadores.com.ar/ultimosorteo",
@@ -4431,10 +4534,10 @@
     }
   ],
   "proximo_sorteo": {
-    "numero": 3432,
-    "fecha": "2026-12-06",
-    "pozo_estimado": 10200000000
+    "numero": 3433,
+    "fecha": "2026-12-09",
+    "pozo_estimado": 5500000000
   },
-  "last_updated": "2026-12-06T20:26:25.117924+00:00",
-  "ultimo_notificado": 3431
+  "last_updated": "2026-12-07T00:40:14.556562+00:00",
+  "ultimo_notificado": 3432
 }
