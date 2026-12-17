@@ -1,6 +1,109 @@
 {
   "sorteos": [
     {
+      "numero": 3435,
+      "fecha": "2026-12-16",
+      "fuente_url": "https://numerosganadores.com.ar/ultimosorteo",
+      "tradicional": [
+        1,
+        8,
+        13,
+        25,
+        28,
+        44
+      ],
+      "segunda": [
+        2,
+        7,
+        19,
+        26,
+        31,
+        45
+      ],
+      "revancha": [
+        7,
+        10,
+        12,
+        25,
+        38,
+        40
+      ],
+      "siempre_sale": [
+        0,
+        2,
+        3,
+        15,
+        19,
+        44
+      ],
+      "premios": {
+        "tradicional": [
+          {
+            "aciertos": 6,
+            "vacante": true,
+            "ganadores": null,
+            "monto": 3300978290
+          },
+          {
+            "aciertos": 5,
+            "vacante": false,
+            "ganadores": 34,
+            "monto": 1306854
+          },
+          {
+            "aciertos": 4,
+            "vacante": false,
+            "ganadores": 1614,
+            "monto": 8258.93
+          }
+        ],
+        "segunda": [
+          {
+            "aciertos": 6,
+            "vacante": true,
+            "ganadores": null,
+            "monto": 1869795449
+          },
+          {
+            "aciertos": 5,
+            "vacante": false,
+            "ganadores": 62,
+            "monto": 716661.87
+          },
+          {
+            "aciertos": 4,
+            "vacante": false,
+            "ganadores": 2089,
+            "monto": 6381
+          }
+        ],
+        "revancha": [
+          {
+            "aciertos": 6,
+            "vacante": true,
+            "ganadores": null,
+            "monto": 1553722776
+          }
+        ],
+        "siempre_sale": [
+          {
+            "aciertos": 5,
+            "vacante": false,
+            "ganadores": 13,
+            "monto": 30664506
+          }
+        ],
+        "pozo_extra": [
+          {
+            "aciertos": 6,
+            "vacante": false,
+            "ganadores": 1130,
+            "monto": 176991
+          }
+        ]
+      }
+    },
+    {
       "numero": 3434,
       "fecha": "2026-12-13",
       "fuente_url": "https://numerosganadores.com.ar/ultimosorteo",
@@ -4740,10 +4843,10 @@
     }
   ],
   "proximo_sorteo": {
-    "numero": 3435,
-    "fecha": "2026-12-16",
-    "pozo_estimado": 7500000000
+    "numero": 3436,
+    "fecha": "2026-12-20",
+    "pozo_estimado": 16400000000
   },
-  "last_updated": "2026-12-16T21:00:27.139289+00:00",
-  "ultimo_notificado": 3434
+  "last_updated": "2026-12-17T00:40:22.593418+00:00",
+  "ultimo_notificado": 3435
 }
