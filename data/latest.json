@@ -1,6 +1,109 @@
 {
   "sorteos": [
     {
+      "numero": 3437,
+      "fecha": "2026-12-23",
+      "fuente_url": "https://numerosganadores.com.ar/ultimosorteo",
+      "tradicional": [
+        2,
+        6,
+        14,
+        23,
+        36,
+        40
+      ],
+      "segunda": [
+        7,
+        9,
+        18,
+        25,
+        29,
+        44
+      ],
+      "revancha": [
+        2,
+        4,
+        9,
+        10,
+        20,
+        38
+      ],
+      "siempre_sale": [
+        0,
+        2,
+        9,
+        15,
+        37,
+        40
+      ],
+      "premios": {
+        "tradicional": [
+          {
+            "aciertos": 6,
+            "vacante": true,
+            "ganadores": null,
+            "monto": 4175183804
+          },
+          {
+            "aciertos": 5,
+            "vacante": false,
+            "ganadores": 55,
+            "monto": 883781
+          },
+          {
+            "aciertos": 4,
+            "vacante": false,
+            "ganadores": 1967,
+            "monto": 7413
+          }
+        ],
+        "segunda": [
+          {
+            "aciertos": 6,
+            "vacante": true,
+            "ganadores": null,
+            "monto": 2744960
+          },
+          {
+            "aciertos": 5,
+            "vacante": false,
+            "ganadores": 36,
+            "monto": 1350222
+          },
+          {
+            "aciertos": 4,
+            "vacante": false,
+            "ganadores": 2440,
+            "monto": 6510
+          }
+        ],
+        "revancha": [
+          {
+            "aciertos": 6,
+            "vacante": false,
+            "ganadores": 1,
+            "monto": 3050435074
+          }
+        ],
+        "siempre_sale": [
+          {
+            "aciertos": 5,
+            "vacante": false,
+            "ganadores": 20,
+            "monto": 21778389
+          }
+        ],
+        "pozo_extra": [
+          {
+            "aciertos": 6,
+            "vacante": false,
+            "ganadores": 1306,
+            "monto": 153139
+          }
+        ]
+      }
+    },
+    {
       "numero": 3436,
       "fecha": "2026-12-20",
       "fuente_url": "https://numerosganadores.com.ar/ultimosorteo",
@@ -4946,10 +5049,10 @@
     }
   ],
   "proximo_sorteo": {
-    "numero": 3437,
-    "fecha": "2026-12-23",
-    "pozo_estimado": 10650000000
+    "numero": 3438,
+    "fecha": "2026-12-27",
+    "pozo_estimado": 9400000000
   },
-  "last_updated": "2026-12-23T18:58:06.848059+00:00",
-  "ultimo_notificado": 3436
+  "last_updated": "2026-12-24T00:40:19.471292+00:00",
+  "ultimo_notificado": 3437
 }
